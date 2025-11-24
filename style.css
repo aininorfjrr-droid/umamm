@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.banner {
+    width: 100%;
+    border-radius: 12px;
+}
+
+h2 {
+    text-align: center;
+    color: #140e01;
+}
+
+p {
+    text-align: center;
+    color: #3f2c2c;
+    padding: 0 5px;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    background: #237a08d7;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff3d2f;
+}
+
+/* Bagian Tentang Kami */
+.tentang-kami {
+    background-color: #b6dab6;   /* warna krem */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.tentang-kami h2 {
+    color: #0a0201;              /* warna merah lembut */
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.tentang-kami p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Footer identitas */
+.footer-identitas {
+    background-color: #25741e;   /* warna merah */
+    text-align: center;
+    padding: 18px;
+    margin-top: 0;
+}
+
+.footer-identitas p {
+    color: white;
+    font-size: 18px;
+    margin: 0;
+}
